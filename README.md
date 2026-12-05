@@ -23,3 +23,10 @@ KantinKita merupakan aplikasi sistem informasi yang dikembangkan untuk membantu 
 - `docs/kebutuhan-nonfungsional.md` — Daftar kebutuhan nonfungsional terukur.
 - `docs/user-stories.md` — Daftar user story beserta tingkat prioritasnya.
 - `docs/acceptance-criteria.md` — Kriteria penerimaan (acceptance criteria) untuk pengujian Issue terkait[cite: 9, 11, 12].
+
+
+## Cara Menggunakan Repositori
+1. **Clone Repositori ke Lokal:**
+   ```bash
+   git clone [https://github.com/Bimskyy-kuy/uts-kantinkita-23312011.git](https://github.com/Bimskyy-kuy/uts-kantinkita-23312011.git)
+   cd uts-kantinkita-23312011
